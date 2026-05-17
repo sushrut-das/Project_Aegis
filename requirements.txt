@@ -1,0 +1,11 @@
+
+streamlit
+openai
+pinecone
+sentence-transformers
+transformers
+duckduckgo-search
+langchain
+tiktoken
+pydantic
+torch
